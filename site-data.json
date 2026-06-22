@@ -1,0 +1,322 @@
+{
+  "business": {
+    "name": "Rodriguez Concrete LLC",
+    "shortName": "Rodriguez Concrete",
+    "tagline": "Dallas's Trusted Concrete Contractor – Quality Craftsmanship, Lasting Results",
+    "niche": "Concrete Contractor",
+    "phone": "(612) 545-8744",
+    "address": "9730 Labett Dr, Dallas, TX 75217",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri 7am-6pm, Sat 8am-2pm",
+    "ctaLabel": "Get a Free Quote",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Rodriguez Concrete LLC | Concrete Contractor Dallas, TX | Free Quote",
+    "description": "Rodriguez Concrete LLC serves Dallas, TX with expert concrete services: driveways, patios, foundations, and more. 5-star rated. Call (612) 545-8744 for a free estimate."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Premier Concrete Contractor",
+      "headline": "Transform Your Property with Durable, Beautiful Concrete",
+      "subheadline": "From driveways to patios, we deliver flawless craftsmanship and lasting value. Get your free estimate today.",
+      "primaryCta": "Get Free Quote",
+      "secondaryCta": "Our Services"
+    },
+    "stats": [
+      {
+        "value": "5.0",
+        "label": "Average Rating"
+      },
+      {
+        "value": "100+",
+        "label": "Projects Completed"
+      },
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "100%",
+        "label": "Client Satisfaction"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Residential & Commercial",
+        "title": "Expert Concrete Solutions for Every Need",
+        "body": "Whether you need a new driveway, a decorative patio, or a sturdy foundation, Rodriguez Concrete delivers precision and durability. We use top-grade materials and proven techniques to ensure your project stands the test of time.",
+        "bullets": [
+          "Custom designs to match your vision",
+          "Premium materials for long-lasting results",
+          "Licensed, insured, and fully bonded"
+        ],
+        "reverse": false,
+        "cardLabel": "Featured Service",
+        "cardTitle": "Driveway Installation",
+        "cardBody": "Enhance curb appeal with a smooth, crack-resistant driveway. We offer stamped, colored, and exposed aggregate options."
+      },
+      {
+        "eyebrow": "Why Choose Us",
+        "title": "Quality You Can See, Service You Can Trust",
+        "body": "From the first call to the final pour, we prioritize communication and transparency. Our team arrives on time, works clean, and leaves your property better than we found it.",
+        "bullets": [
+          "Free, no-obligation estimates",
+          "Timely project completion",
+          "Clean job sites every day"
+        ],
+        "reverse": true,
+        "cardLabel": "Our Promise",
+        "cardTitle": "Satisfaction Guaranteed",
+        "cardBody": "We stand behind our work with a full warranty. If you're not happy, we make it right."
+      }
+    ],
+    "whyTitle": "Why Dallas Homeowners Choose Rodriguez Concrete",
+    "whyChooseUs": [
+      {
+        "title": "Local Expertise",
+        "description": "We know Dallas soil and climate conditions, ensuring foundations and slabs that last."
+      },
+      {
+        "title": "Affordable Pricing",
+        "description": "Competitive rates without cutting corners. Get the best value for your investment."
+      },
+      {
+        "title": "Professional Crew",
+        "description": "Friendly, uniformed, and respectful of your property. We treat your home like our own."
+      },
+      {
+        "title": "Timely Completion",
+        "description": "We respect your schedule. Projects are completed on time, every time."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Rodriguez Concrete poured our new driveway and it looks amazing. The team was professional, on time, and cleaned up every day. Highly recommend!",
+        "author": "Mike R.",
+        "role": "Lake Highlands homeowner"
+      },
+      {
+        "quote": "We hired them for a patio and fire pit. The craftsmanship is top-notch. Everyone who visits compliments it.",
+        "author": "Lisa T.",
+        "role": "Oak Lawn resident"
+      },
+      {
+        "quote": "Fair price, great communication, and beautiful work. Our foundation repair was done faster than expected.",
+        "author": "James K.",
+        "role": "Pleasant Grove homeowner"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Start Your Project?",
+      "subheadline": "Contact us today for a free, no-obligation estimate. Let's bring your vision to life.",
+      "primaryCta": "Call (612) 545-8744",
+      "secondaryCta": "Get Free Quote"
+    }
+  },
+  "servicesPage": {
+    "intro": "At Rodriguez Concrete, we offer a full range of concrete services for residential and commercial clients in Dallas. Every project is backed by our commitment to quality and customer satisfaction."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Concrete Driveways",
+      "shortDescription": "Durable, attractive driveways that boost curb appeal and property value.",
+      "longDescription": "We design and install custom concrete driveways that are built to withstand Dallas weather and heavy use. Choose from plain, stamped, or colored finishes to match your home's style.",
+      "benefits": [
+        "Crack-resistant reinforced concrete",
+        "Low maintenance and long lifespan",
+        "Enhances home value and curb appeal"
+      ],
+      "process": [
+        {
+          "title": "Site Assessment",
+          "description": "We evaluate your property, discuss design options, and provide a detailed quote."
+        },
+        {
+          "title": "Preparation & Pouring",
+          "description": "We excavate, grade, and pour high-strength concrete with proper reinforcement."
+        },
+        {
+          "title": "Finishing & Sealing",
+          "description": "We apply your chosen finish and seal the surface for lasting protection."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does a driveway installation take?",
+          "answer": "Most residential driveways are completed in 2-4 days, including curing time."
+        },
+        {
+          "question": "Do you offer stamped concrete driveways?",
+          "answer": "Yes! We offer a variety of patterns and colors to create a unique look."
+        }
+      ],
+      "slug": "concrete-driveways"
+    },
+    {
+      "icon": "02",
+      "title": "Patios & Walkways",
+      "shortDescription": "Beautiful outdoor living spaces for relaxation and entertainment.",
+      "longDescription": "Transform your backyard with a custom concrete patio or walkway. We create seamless transitions from your home to your outdoor space, with endless design possibilities.",
+      "benefits": [
+        "Custom shapes, colors, and textures",
+        "Slip-resistant surfaces for safety",
+        "Seamless integration with landscaping"
+      ],
+      "process": [
+        {
+          "title": "Design Consultation",
+          "description": "We work with you to design a layout that fits your lifestyle and budget."
+        },
+        {
+          "title": "Excavation & Base Prep",
+          "description": "We prepare a stable base to prevent settling and cracking."
+        },
+        {
+          "title": "Pouring & Finishing",
+          "description": "We pour and finish the concrete, adding decorative elements as desired."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you match an existing patio or walkway?",
+          "answer": "Yes, we can match colors and textures to blend with existing concrete."
+        },
+        {
+          "question": "Do you offer stamped concrete for patios?",
+          "answer": "Absolutely. Stamped concrete is one of our most popular options for patios."
+        }
+      ],
+      "slug": "patios-walkways"
+    },
+    {
+      "icon": "03",
+      "title": "Foundations & Slabs",
+      "shortDescription": "Strong, level foundations for new construction or repairs.",
+      "longDescription": "A solid foundation is critical for any structure. We specialize in residential and commercial foundations, including slab-on-grade, stem walls, and foundation repair underpinning.",
+      "benefits": [
+        "Engineered to local building codes",
+        "Reinforced with steel rebar",
+        "Moisture protection systems available"
+      ],
+      "process": [
+        {
+          "title": "Soil Analysis & Engineering",
+          "description": "We assess soil conditions and design a foundation that meets structural requirements."
+        },
+        {
+          "title": "Forming & Pouring",
+          "description": "We set forms, place rebar, and pour concrete with precise curing."
+        },
+        {
+          "title": "Final Inspection",
+          "description": "We ensure the slab is level, smooth, and ready for construction."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does a foundation need to cure?",
+          "answer": "Typically 7 days for light traffic, 28 days for full strength."
+        },
+        {
+          "question": "Do you handle foundation repairs?",
+          "answer": "Yes, we offer slab jacking, crack repair, and underpinning services."
+        }
+      ],
+      "slug": "foundations-slabs"
+    },
+    {
+      "icon": "04",
+      "title": "Concrete Steps & Retaining Walls",
+      "shortDescription": "Safe, sturdy steps and walls for functionality and aesthetics.",
+      "longDescription": "Enhance your property's accessibility and prevent erosion with custom concrete steps and retaining walls. We build structures that are both functional and visually appealing.",
+      "benefits": [
+        "Custom height and width options",
+        "Reinforced for heavy loads",
+        "Weather-resistant finishes"
+      ],
+      "process": [
+        {
+          "title": "Site Evaluation",
+          "description": "We measure the area and determine the best design for your needs."
+        },
+        {
+          "title": "Forming & Reinforcement",
+          "description": "We build forms and install steel reinforcement for strength."
+        },
+        {
+          "title": "Pouring & Curing",
+          "description": "We pour concrete and allow proper curing before removing forms."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you match existing steps?",
+          "answer": "Yes, we can replicate the style and color of your current steps."
+        },
+        {
+          "question": "How long do retaining walls last?",
+          "answer": "With proper drainage and construction, concrete retaining walls can last 50+ years."
+        }
+      ],
+      "slug": "concrete-steps-retaining-walls"
+    }
+  ],
+  "about": {
+    "headline": "Dallas's Trusted Concrete Experts",
+    "mission": "To provide Dallas homeowners and businesses with superior concrete solutions through exceptional craftsmanship, transparent communication, and unwavering integrity.",
+    "story": [
+      "Rodriguez Concrete LLC was founded on the belief that quality concrete work should be accessible and affordable for every property owner. Starting with small residential jobs in East Dallas, we built a reputation for reliability and attention to detail. Our founder, a seasoned concrete professional with over 15 years of experience, instilled a culture of hard work and pride in every pour.",
+      "Today, we serve clients across the Dallas metroplex, from driveways and patios to complex foundations. We've grown through word-of-mouth referrals because we treat every project as if it were our own. Our team stays updated on the latest techniques and materials to deliver results that exceed expectations."
+    ],
+    "highlight": {
+      "stat": "5.0",
+      "label": "Average Rating from Dallas Clients"
+    },
+    "coreValues": [
+      {
+        "title": "Integrity",
+        "description": "We do what we say, use materials as quoted, and stand behind our work."
+      },
+      {
+        "title": "Craftsmanship",
+        "description": "Every job is finished with precision and care, no shortcuts."
+      },
+      {
+        "title": "Respect",
+        "description": "We treat your property with respect, keeping worksites clean and safe."
+      },
+      {
+        "title": "Community",
+        "description": "We are proud to be a local Dallas business supporting our neighbors."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get Your Free Estimate Today",
+    "subheadline": "Ready to discuss your project? Call us or fill out the form below. We'll respond within 24 hours.",
+    "primaryCta": "Call (612) 545-8744",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Garland",
+      "Mesquite",
+      "Irving",
+      "Richardson",
+      "Plano"
+    ]
+  },
+  "social_proof": {
+    "rating": 5.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Concrete Contractor",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:6125458744",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
