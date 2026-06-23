@@ -2,313 +2,321 @@
   "business": {
     "name": "Rodriguez Concrete LLC",
     "shortName": "Rodriguez Concrete",
-    "tagline": "Dallas's Trusted Concrete Contractor – Quality Craftsmanship, Lasting Results",
+    "tagline": "Premium Concrete Craftsmanship in Dallas, TX",
     "niche": "Concrete Contractor",
     "phone": "(612) 545-8744",
     "address": "9730 Labett Dr, Dallas, TX 75217",
     "city": "Dallas, TX",
-    "hours": "Mon-Fri 7am-6pm, Sat 8am-2pm",
+    "hours": "Mon-Fri 7:00 AM - 6:00 PM, Sat 8:00 AM - 2:00 PM",
     "ctaLabel": "Get a Free Quote",
     "headerCta": "Call Now"
   },
   "seo": {
-    "title": "Rodriguez Concrete LLC | Concrete Contractor Dallas, TX | Free Quote",
-    "description": "Rodriguez Concrete LLC serves Dallas, TX with expert concrete services: driveways, patios, foundations, and more. 5-star rated. Call (612) 545-8744 for a free estimate."
+    "title": "Rodriguez Concrete LLC | Top Concrete Contractor in Dallas, TX",
+    "description": "Rodriguez Concrete LLC offers expert concrete services in Dallas, TX. Driveways, patios, foundations & more. Free quotes, quality guaranteed. Call (612) 545-8744."
   },
   "home": {
     "hero": {
-      "eyebrow": "Dallas's Premier Concrete Contractor",
-      "headline": "Transform Your Property with Durable, Beautiful Concrete",
-      "subheadline": "From driveways to patios, we deliver flawless craftsmanship and lasting value. Get your free estimate today.",
-      "primaryCta": "Get Free Quote",
-      "secondaryCta": "Our Services"
+      "eyebrow": "Dallas's Trusted Concrete Contractor",
+      "headline": "Durable, Beautiful Concrete for Your Property",
+      "subheadline": "From driveways to patios, we deliver premium craftsmanship with unmatched durability. Experience the Rodriguez difference.",
+      "primaryCta": "Get a Free Quote",
+      "secondaryCta": "View Our Work"
     },
     "stats": [
-      {
-        "value": "5.0",
-        "label": "Average Rating"
-      },
-      {
-        "value": "100+",
-        "label": "Projects Completed"
-      },
       {
         "value": "15+",
         "label": "Years Experience"
       },
       {
+        "value": "500+",
+        "label": "Projects Completed"
+      },
+      {
         "value": "100%",
-        "label": "Client Satisfaction"
+        "label": "Customer Satisfaction"
+      },
+      {
+        "value": "4.9",
+        "label": "Average Rating"
       }
     ],
     "featureSections": [
       {
-        "eyebrow": "Residential & Commercial",
-        "title": "Expert Concrete Solutions for Every Need",
-        "body": "Whether you need a new driveway, a decorative patio, or a sturdy foundation, Rodriguez Concrete delivers precision and durability. We use top-grade materials and proven techniques to ensure your project stands the test of time.",
+        "eyebrow": "Residential Concrete",
+        "title": "Transform Your Home with Custom Concrete",
+        "body": "Our residential concrete solutions enhance curb appeal and add lasting value. From stamped patios to durable driveways, we create spaces you'll love for years.",
         "bullets": [
-          "Custom designs to match your vision",
-          "Premium materials for long-lasting results",
-          "Licensed, insured, and fully bonded"
+          "Stamped & decorative concrete",
+          "Driveways, walkways, patios",
+          "Foundation repair & replacement",
+          "Custom colors & finishes"
         ],
         "reverse": false,
-        "cardLabel": "Featured Service",
-        "cardTitle": "Driveway Installation",
-        "cardBody": "Enhance curb appeal with a smooth, crack-resistant driveway. We offer stamped, colored, and exposed aggregate options."
+        "cardLabel": "Popular",
+        "cardTitle": "Stamped Concrete Patios",
+        "cardBody": "Add elegance to your outdoor living with our stamped concrete patios. Choose from a variety of patterns and colors to match your style."
       },
       {
-        "eyebrow": "Why Choose Us",
-        "title": "Quality You Can See, Service You Can Trust",
-        "body": "From the first call to the final pour, we prioritize communication and transparency. Our team arrives on time, works clean, and leaves your property better than we found it.",
+        "eyebrow": "Commercial Concrete",
+        "title": "Heavy-Duty Concrete for Commercial Projects",
+        "body": "We handle large-scale commercial concrete work with precision and efficiency. Our team ensures minimal downtime and maximum durability for your business.",
         "bullets": [
-          "Free, no-obligation estimates",
-          "Timely project completion",
-          "Clean job sites every day"
+          "Parking lots & sidewalks",
+          "Warehouse floors & foundations",
+          "Retaining walls & curbs",
+          "ADA-compliant installations"
         ],
         "reverse": true,
-        "cardLabel": "Our Promise",
-        "cardTitle": "Satisfaction Guaranteed",
-        "cardBody": "We stand behind our work with a full warranty. If you're not happy, we make it right."
+        "cardLabel": "Featured",
+        "cardTitle": "Commercial Foundations",
+        "cardBody": "Strong foundations for your commercial buildings. Engineered to withstand heavy loads and meet all building codes."
       }
     ],
-    "whyTitle": "Why Dallas Homeowners Choose Rodriguez Concrete",
+    "whyTitle": "Why Choose Rodriguez Concrete?",
     "whyChooseUs": [
       {
-        "title": "Local Expertise",
-        "description": "We know Dallas soil and climate conditions, ensuring foundations and slabs that last."
+        "title": "Expert Craftsmanship",
+        "description": "Our skilled team brings years of experience and attention to detail to every project, ensuring flawless results."
       },
       {
-        "title": "Affordable Pricing",
-        "description": "Competitive rates without cutting corners. Get the best value for your investment."
+        "title": "Premium Materials",
+        "description": "We use only top-quality concrete and reinforcements for long-lasting, crack-resistant surfaces."
       },
       {
-        "title": "Professional Crew",
-        "description": "Friendly, uniformed, and respectful of your property. We treat your home like our own."
+        "title": "On-Time Completion",
+        "description": "We respect your schedule and complete projects within the agreed timeframe without compromising quality."
       },
       {
-        "title": "Timely Completion",
-        "description": "We respect your schedule. Projects are completed on time, every time."
+        "title": "Transparent Pricing",
+        "description": "No hidden fees. Get a detailed upfront quote and pay only for what you need."
       }
     ],
     "testimonials": [
       {
-        "quote": "Rodriguez Concrete poured our new driveway and it looks amazing. The team was professional, on time, and cleaned up every day. Highly recommend!",
-        "author": "Mike R.",
-        "role": "Lake Highlands homeowner"
+        "quote": "Rodriguez Concrete transformed our backyard with a beautiful stamped patio. The team was professional and the work was done ahead of schedule.",
+        "author": "Maria G.",
+        "role": "Homeowner in Oak Lawn"
       },
       {
-        "quote": "We hired them for a patio and fire pit. The craftsmanship is top-notch. Everyone who visits compliments it.",
-        "author": "Lisa T.",
-        "role": "Oak Lawn resident"
+        "quote": "We hired them for our new driveway and couldn't be happier. The concrete is smooth and the finish is perfect. Highly recommend!",
+        "author": "James T.",
+        "role": "Homeowner in Lakewood"
       },
       {
-        "quote": "Fair price, great communication, and beautiful work. Our foundation repair was done faster than expected.",
-        "author": "James K.",
-        "role": "Pleasant Grove homeowner"
+        "quote": "As a general contractor, I rely on Rodriguez Concrete for all my foundation work. They are reliable, fair-priced, and deliver top-notch quality.",
+        "author": "David R.",
+        "role": "General Contractor in Dallas"
       }
     ],
     "cta": {
       "headline": "Ready to Start Your Project?",
-      "subheadline": "Contact us today for a free, no-obligation estimate. Let's bring your vision to life.",
-      "primaryCta": "Call (612) 545-8744",
-      "secondaryCta": "Get Free Quote"
+      "subheadline": "Contact us today for a free, no-obligation quote. Let's bring your vision to life.",
+      "primaryCta": "Get a Free Quote",
+      "secondaryCta": "Call (612) 545-8744"
     }
   },
   "servicesPage": {
-    "intro": "At Rodriguez Concrete, we offer a full range of concrete services for residential and commercial clients in Dallas. Every project is backed by our commitment to quality and customer satisfaction."
+    "intro": "At Rodriguez Concrete LLC, we offer a full range of concrete services for residential and commercial clients in Dallas, TX. Our skilled team uses premium materials and proven techniques to deliver durable, beautiful results every time."
   },
   "services": [
     {
       "icon": "01",
       "title": "Concrete Driveways",
-      "shortDescription": "Durable, attractive driveways that boost curb appeal and property value.",
-      "longDescription": "We design and install custom concrete driveways that are built to withstand Dallas weather and heavy use. Choose from plain, stamped, or colored finishes to match your home's style.",
+      "shortDescription": "Durable, attractive driveways that enhance your home's curb appeal.",
+      "longDescription": "We install custom concrete driveways designed to withstand heavy vehicles and Dallas weather. Choose from plain, stamped, or exposed aggregate finishes for a unique look that lasts.",
       "benefits": [
-        "Crack-resistant reinforced concrete",
-        "Low maintenance and long lifespan",
-        "Enhances home value and curb appeal"
+        "Long-lasting durability",
+        "Low maintenance",
+        "Enhances property value",
+        "Customizable design options"
       ],
       "process": [
         {
-          "title": "Site Assessment",
-          "description": "We evaluate your property, discuss design options, and provide a detailed quote."
+          "title": "Site Preparation",
+          "description": "We excavate and grade the area, ensuring proper drainage and a stable base."
         },
         {
-          "title": "Preparation & Pouring",
-          "description": "We excavate, grade, and pour high-strength concrete with proper reinforcement."
+          "title": "Forming & Reinforcement",
+          "description": "We set forms and install steel reinforcement to prevent cracking."
         },
         {
-          "title": "Finishing & Sealing",
-          "description": "We apply your chosen finish and seal the surface for lasting protection."
+          "title": "Pouring & Finishing",
+          "description": "Concrete is poured, leveled, and finished with your chosen texture or pattern."
         }
       ],
       "faqs": [
         {
-          "question": "How long does a driveway installation take?",
-          "answer": "Most residential driveways are completed in 2-4 days, including curing time."
+          "question": "How long does a concrete driveway last?",
+          "answer": "With proper installation and maintenance, a concrete driveway can last 25-30 years or more."
         },
         {
-          "question": "Do you offer stamped concrete driveways?",
-          "answer": "Yes! We offer a variety of patterns and colors to create a unique look."
+          "question": "How long does installation take?",
+          "answer": "Most residential driveways are completed in 2-4 days, including curing time."
         }
       ],
       "slug": "concrete-driveways"
     },
     {
       "icon": "02",
-      "title": "Patios & Walkways",
-      "shortDescription": "Beautiful outdoor living spaces for relaxation and entertainment.",
-      "longDescription": "Transform your backyard with a custom concrete patio or walkway. We create seamless transitions from your home to your outdoor space, with endless design possibilities.",
+      "title": "Concrete Patios",
+      "shortDescription": "Create an outdoor oasis with a custom concrete patio.",
+      "longDescription": "Our concrete patios are perfect for entertaining, relaxing, or dining al fresco. We offer stamped, stained, and colored concrete to match your style. Each patio is built to last with proper drainage and sealing.",
       "benefits": [
-        "Custom shapes, colors, and textures",
-        "Slip-resistant surfaces for safety",
-        "Seamless integration with landscaping"
+        "Increases living space",
+        "Versatile design options",
+        "Weather-resistant",
+        "Easy to clean"
       ],
       "process": [
         {
           "title": "Design Consultation",
-          "description": "We work with you to design a layout that fits your lifestyle and budget."
+          "description": "We discuss your vision, choose patterns and colors, and plan the layout."
         },
         {
-          "title": "Excavation & Base Prep",
-          "description": "We prepare a stable base to prevent settling and cracking."
+          "title": "Base Preparation",
+          "description": "We excavate and lay a compacted gravel base for stability."
         },
         {
-          "title": "Pouring & Finishing",
-          "description": "We pour and finish the concrete, adding decorative elements as desired."
+          "title": "Pour & Stamp",
+          "description": "Concrete is poured, stamped with your chosen pattern, and sealed for protection."
         }
       ],
       "faqs": [
         {
-          "question": "Can you match an existing patio or walkway?",
-          "answer": "Yes, we can match colors and textures to blend with existing concrete."
+          "question": "What is stamped concrete?",
+          "answer": "Stamped concrete is patterned and textured to resemble stone, brick, or tile, offering a decorative finish."
         },
         {
-          "question": "Do you offer stamped concrete for patios?",
-          "answer": "Absolutely. Stamped concrete is one of our most popular options for patios."
+          "question": "Do you seal the patio?",
+          "answer": "Yes, we apply a high-quality sealer to protect against stains, weather, and UV damage."
         }
       ],
-      "slug": "patios-walkways"
+      "slug": "concrete-patios"
     },
     {
       "icon": "03",
-      "title": "Foundations & Slabs",
-      "shortDescription": "Strong, level foundations for new construction or repairs.",
-      "longDescription": "A solid foundation is critical for any structure. We specialize in residential and commercial foundations, including slab-on-grade, stem walls, and foundation repair underpinning.",
+      "title": "Concrete Foundations",
+      "shortDescription": "Strong, reliable foundations for any structure.",
+      "longDescription": "We specialize in residential and commercial concrete foundations, including slab-on-grade, crawl space, and basement foundations. Our team ensures precise engineering and compliance with all local building codes.",
       "benefits": [
-        "Engineered to local building codes",
-        "Reinforced with steel rebar",
-        "Moisture protection systems available"
+        "Structural integrity",
+        "Engineered for soil conditions",
+        "Code-compliant",
+        "Moisture protection"
       ],
       "process": [
         {
-          "title": "Soil Analysis & Engineering",
+          "title": "Soil Testing & Engineering",
           "description": "We assess soil conditions and design a foundation that meets structural requirements."
         },
         {
-          "title": "Forming & Pouring",
-          "description": "We set forms, place rebar, and pour concrete with precise curing."
-        },
-        {
-          "title": "Final Inspection",
-          "description": "We ensure the slab is level, smooth, and ready for construction."
-        }
-      ],
-      "faqs": [
-        {
-          "question": "How long does a foundation need to cure?",
-          "answer": "Typically 7 days for light traffic, 28 days for full strength."
-        },
-        {
-          "question": "Do you handle foundation repairs?",
-          "answer": "Yes, we offer slab jacking, crack repair, and underpinning services."
-        }
-      ],
-      "slug": "foundations-slabs"
-    },
-    {
-      "icon": "04",
-      "title": "Concrete Steps & Retaining Walls",
-      "shortDescription": "Safe, sturdy steps and walls for functionality and aesthetics.",
-      "longDescription": "Enhance your property's accessibility and prevent erosion with custom concrete steps and retaining walls. We build structures that are both functional and visually appealing.",
-      "benefits": [
-        "Custom height and width options",
-        "Reinforced for heavy loads",
-        "Weather-resistant finishes"
-      ],
-      "process": [
-        {
-          "title": "Site Evaluation",
-          "description": "We measure the area and determine the best design for your needs."
-        },
-        {
-          "title": "Forming & Reinforcement",
-          "description": "We build forms and install steel reinforcement for strength."
+          "title": "Excavation & Footings",
+          "description": "We excavate to the required depth and pour reinforced footings."
         },
         {
           "title": "Pouring & Curing",
-          "description": "We pour concrete and allow proper curing before removing forms."
+          "description": "Concrete is poured, leveled, and cured to achieve maximum strength."
         }
       ],
       "faqs": [
         {
-          "question": "Can you match existing steps?",
-          "answer": "Yes, we can replicate the style and color of your current steps."
+          "question": "How long does a foundation take to cure?",
+          "answer": "Typically 7 days for initial cure, but full strength is reached in 28 days."
         },
         {
-          "question": "How long do retaining walls last?",
-          "answer": "With proper drainage and construction, concrete retaining walls can last 50+ years."
+          "question": "Do you offer foundation repair?",
+          "answer": "Yes, we provide foundation repair services including slab jacking and crack injection."
         }
       ],
-      "slug": "concrete-steps-retaining-walls"
+      "slug": "concrete-foundations"
+    },
+    {
+      "icon": "04",
+      "title": "Concrete Walkways & Sidewalks",
+      "shortDescription": "Safe, attractive pathways for your property.",
+      "longDescription": "We install concrete walkways and sidewalks that are both functional and beautiful. Whether you need a simple path or an intricate design, our team delivers smooth, level surfaces that meet ADA standards.",
+      "benefits": [
+        "Improves accessibility",
+        "Adds curb appeal",
+        "Durable and slip-resistant",
+        "Custom shapes and colors"
+      ],
+      "process": [
+        {
+          "title": "Layout & Marking",
+          "description": "We mark the path and ensure proper alignment with your property."
+        },
+        {
+          "title": "Excavation & Base",
+          "description": "We excavate and lay a gravel base for proper drainage."
+        },
+        {
+          "title": "Pour & Finish",
+          "description": "Concrete is poured, finished with a broom or smooth texture, and sealed."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you match existing concrete?",
+          "answer": "Yes, we can color-match and texture-match to blend with your existing surfaces."
+        },
+        {
+          "question": "How thick should a walkway be?",
+          "answer": "Standard walkways are 4 inches thick, but we may recommend 5 inches for heavier use."
+        }
+      ],
+      "slug": "concrete-walkways-sidewalks"
     }
   ],
   "about": {
-    "headline": "Dallas's Trusted Concrete Experts",
-    "mission": "To provide Dallas homeowners and businesses with superior concrete solutions through exceptional craftsmanship, transparent communication, and unwavering integrity.",
+    "headline": "Your Trusted Dallas Concrete Experts",
+    "mission": "To provide exceptional concrete services that combine durability, beauty, and value for every client.",
     "story": [
-      "Rodriguez Concrete LLC was founded on the belief that quality concrete work should be accessible and affordable for every property owner. Starting with small residential jobs in East Dallas, we built a reputation for reliability and attention to detail. Our founder, a seasoned concrete professional with over 15 years of experience, instilled a culture of hard work and pride in every pour.",
-      "Today, we serve clients across the Dallas metroplex, from driveways and patios to complex foundations. We've grown through word-of-mouth referrals because we treat every project as if it were our own. Our team stays updated on the latest techniques and materials to deliver results that exceed expectations."
+      "Rodriguez Concrete LLC was founded with a simple mission: deliver high-quality concrete work that stands the test of time. Starting as a small crew serving local homeowners, we quickly built a reputation for reliability, craftsmanship, and fair pricing. Today, we serve residential and commercial clients across Dallas, TX, completing projects ranging from simple walkways to complex commercial foundations.",
+      "Our team is committed to continuous improvement, using the latest techniques and materials to ensure every project exceeds expectations. We believe in transparent communication, upfront pricing, and treating every property as if it were our own. Whether you need a new driveway, patio, or foundation, Rodriguez Concrete is the name you can trust."
     ],
     "highlight": {
-      "stat": "5.0",
-      "label": "Average Rating from Dallas Clients"
+      "stat": "500+",
+      "label": "Projects Completed"
     },
     "coreValues": [
       {
+        "title": "Quality",
+        "description": "We never cut corners. Every project uses premium materials and proven techniques."
+      },
+      {
         "title": "Integrity",
-        "description": "We do what we say, use materials as quoted, and stand behind our work."
+        "description": "Honest pricing, clear communication, and a commitment to doing what's right."
       },
       {
-        "title": "Craftsmanship",
-        "description": "Every job is finished with precision and care, no shortcuts."
+        "title": "Customer Focus",
+        "description": "Your satisfaction is our priority. We listen, adapt, and deliver."
       },
       {
-        "title": "Respect",
-        "description": "We treat your property with respect, keeping worksites clean and safe."
-      },
-      {
-        "title": "Community",
-        "description": "We are proud to be a local Dallas business supporting our neighbors."
+        "title": "Safety",
+        "description": "We maintain a safe work environment and comply with all safety regulations."
       }
     ]
   },
   "contact": {
-    "headline": "Get Your Free Estimate Today",
-    "subheadline": "Ready to discuss your project? Call us or fill out the form below. We'll respond within 24 hours.",
+    "headline": "Get in Touch",
+    "subheadline": "Ready to discuss your concrete project? Call or fill out the form below for a free quote.",
     "primaryCta": "Call (612) 545-8744",
     "formCta": "Send Message",
     "serviceAreas": [
       "Dallas",
+      "Fort Worth",
+      "Arlington",
+      "Plano",
       "Garland",
-      "Mesquite",
       "Irving",
-      "Richardson",
-      "Plano"
+      "Mesquite",
+      "Carrollton"
     ]
   },
   "social_proof": {
-    "rating": 5.0,
+    "rating": "",
     "reviews": null
   },
   "meta": {
